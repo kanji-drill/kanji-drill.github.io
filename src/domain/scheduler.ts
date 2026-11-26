@@ -3,7 +3,7 @@ export const DAY_START_HOUR = 4;
 /** 復習の間隔（日）。段階 0 → 1 → 2 の順に進み、3 回続けて書けたら外す */
 export const REVIEW_INTERVALS = [1, 3, 7] as const;
 export const DAILY_NEW_SETS = 3;
-export const DAILY_REVIEW_WORDS = 30;
+export const DAILY_REVIEW_WORDS = 60;
 /** 復習の 1 セットの語数（D29）。5 択がなく 1 語ずつ短く終わるので、新しい問題より多くする */
 export const REVIEW_SET_WORDS = 10;
 
